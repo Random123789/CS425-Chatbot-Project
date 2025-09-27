@@ -1,0 +1,8 @@
+datasets>=2.19.0      # Hugging Face datasets (for loading/saving datasets)
+soundfile>=0.12.1     # to read audio files
+numpy>=1.23.0         # math & array operations
+
+torch==2.8.0+cpu
+torchaudio==2.8.0+cpu
+torchcodec==0.7
+--extra-index-url https://download.pytorch.org/whl/cpu
